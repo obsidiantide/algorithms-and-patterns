@@ -18,5 +18,5 @@ Backlog grouped by domain. Mark items `- [x]` when done.
 
 ## D. Performance and polish
 - [x] Add type-checking (mypy) config and fix reported issues
-- [ ] Benchmark script comparing sorting implementations
+- [x] Benchmark script comparing sorting implementations (`python -m benchmarks.bench_sorting`)
 - [x] CI workflow running pytest and mypy on Python 3.10-3.13
