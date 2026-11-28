@@ -15,7 +15,8 @@ Backlog grouped by domain. Mark items `- [x]` when done.
 - [x] Concurrency tests for `CircuitBreaker` and `TokenBucketRateLimiter`
 
 ## C. Architecture and refactoring
-- [ ] Add `__init__.py` packages and a shared `Graph` type alias for graph algorithms
+- [x] Shared `Graph` type alias for unweighted graph algorithms (`algorithms/graphs/_types.py`)
+- [ ] Add `__init__.py` packages for algorithms, structures, utils and patterns
 - [x] Share edge-list validation between Bellman-Ford and Floyd-Warshall
 
 ## D. Performance and polish

@@ -1,8 +1,8 @@
 """Topological sort implementation using Kahn's algorithm."""
 from collections import deque
-from typing import Dict, Iterable, List, Mapping, TypeVar
+from typing import Dict, List
 
-T = TypeVar("T")
+from algorithms.graphs._types import Graph, T
 
 
 class CycleError(ValueError):
@@ -10,7 +10,7 @@ class CycleError(ValueError):
     pass
 
 
-def topological_sort(graph: Mapping[T, Iterable[T]]) -> List[T]:
+def topological_sort(graph: Graph[T]) -> List[T]:
     """Perform a topological sort on a directed acyclic graph (DAG) using Kahn's algorithm.
 
     Args:

@@ -1,11 +1,11 @@
 """Breadth-first search (BFS) and depth-first search (DFS) graph traversals."""
 from collections import deque
-from typing import Dict, Iterable, List, Mapping, Optional, Set, TypeVar
+from typing import Dict, List, Optional, Set
 
-T = TypeVar("T")
+from algorithms.graphs._types import Graph, T
 
 
-def bfs(graph: Mapping[T, Iterable[T]], start: T) -> List[T]:
+def bfs(graph: Graph[T], start: T) -> List[T]:
     """Perform breadth-first search traversal starting from a given vertex.
 
     Time Complexity: O(V + E)
@@ -26,7 +26,7 @@ def bfs(graph: Mapping[T, Iterable[T]], start: T) -> List[T]:
     return order
 
 
-def dfs(graph: Mapping[T, Iterable[T]], start: T) -> List[T]:
+def dfs(graph: Graph[T], start: T) -> List[T]:
     """Perform depth-first search traversal starting from a given vertex.
 
     Time Complexity: O(V + E)
@@ -50,7 +50,7 @@ def dfs(graph: Mapping[T, Iterable[T]], start: T) -> List[T]:
 
 
 def shortest_path(
-    graph: Mapping[T, Iterable[T]], start: T, target: T
+    graph: Graph[T], start: T, target: T
 ) -> Optional[List[T]]:
     """Find the shortest unweighted path between start and target using BFS.
 
