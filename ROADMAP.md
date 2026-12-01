@@ -8,7 +8,7 @@ Backlog grouped by domain. Mark items `- [x]` when done.
 - [x] A* pathfinding on a grid
 - [x] Sliding-window rate limiter in `utils/sliding_window.py`
 - [x] Z-algorithm array and substring search (`algorithms/strings/z_algorithm.py`)
-- [ ] Rabin-Karp multi-pattern search
+- [x] Rabin-Karp multi-pattern search (`algorithms/strings/rabin_karp.py`)
 
 ## B. Test coverage
 - [x] Property-based comparison tests for sorting against `sorted()`
