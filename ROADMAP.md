@@ -18,7 +18,7 @@ Backlog grouped by domain. Mark items `- [x]` when done.
 
 ## C. Architecture and refactoring
 - [x] Shared `Graph` type alias for unweighted graph algorithms (`algorithms/graphs/_types.py`)
-- [ ] Add `__init__.py` packages for algorithms, structures, utils and patterns
+- [x] Add `__init__.py` packages for algorithms, structures, utils and patterns
 - [x] Share edge-list validation between Bellman-Ford and Floyd-Warshall
 
 ## D. Performance and polish
