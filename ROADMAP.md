@@ -10,7 +10,7 @@ Backlog grouped by domain. Mark items `- [x]` when done.
 - [x] Z-algorithm array and substring search (`algorithms/strings/z_algorithm.py`)
 - [x] Rabin-Karp multi-pattern search (`algorithms/strings/rabin_karp.py`)
 - [x] Manacher longest palindromic substring (`algorithms/strings/manacher.py`)
-- [ ] Aho-Corasick multi-pattern automaton
+- [x] Aho-Corasick multi-pattern automaton (`algorithms/strings/aho_corasick.py`)
 
 ## B. Test coverage
 - [x] Property-based comparison tests for sorting against `sorted()`
