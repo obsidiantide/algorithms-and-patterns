@@ -11,6 +11,8 @@ Backlog grouped by domain. Mark items `- [x]` when done.
 - [x] Rabin-Karp multi-pattern search (`algorithms/strings/rabin_karp.py`)
 - [x] Manacher longest palindromic substring (`algorithms/strings/manacher.py`)
 - [x] Aho-Corasick multi-pattern automaton (`algorithms/strings/aho_corasick.py`)
+- [x] Prim minimum spanning tree (`algorithms/graphs/prim.py`)
+- [ ] Tarjan strongly connected components
 
 ## B. Test coverage
 - [x] Property-based comparison tests for sorting against `sorted()`
