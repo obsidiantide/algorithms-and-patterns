@@ -13,6 +13,7 @@ Backlog grouped by domain. Mark items `- [x]` when done.
 - [x] Aho-Corasick multi-pattern automaton (`algorithms/strings/aho_corasick.py`)
 - [x] Prim minimum spanning tree (`algorithms/graphs/prim.py`)
 - [x] Tarjan strongly connected components (`algorithms/graphs/scc.py`)
+- [x] Longest increasing subsequence in O(n log n) (`algorithms/dynamic/lis.py`)
 
 ## B. Test coverage
 - [x] Property-based comparison tests for sorting against `sorted()`
