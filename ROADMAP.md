@@ -14,6 +14,10 @@ Backlog grouped by domain. Mark items `- [x]` when done.
 - [x] Prim minimum spanning tree (`algorithms/graphs/prim.py`)
 - [x] Tarjan strongly connected components (`algorithms/graphs/scc.py`)
 - [x] Longest increasing subsequence in O(n log n) (`algorithms/dynamic/lis.py`)
+- [x] Bipartite check with two-colouring (`algorithms/graphs/bipartite.py`)
+- [x] Sparse table for static range min/max/gcd queries (`structures/sparse_table.py`)
+- [ ] Bridges and articulation points (`algorithms/graphs/bridges.py`)
+- [ ] Binary lifting LCA for rooted trees
 
 ## B. Test coverage
 - [x] Property-based comparison tests for sorting against `sorted()`
