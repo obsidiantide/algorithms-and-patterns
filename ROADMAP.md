@@ -16,7 +16,7 @@ Backlog grouped by domain. Mark items `- [x]` when done.
 - [x] Longest increasing subsequence in O(n log n) (`algorithms/dynamic/lis.py`)
 - [x] Bipartite check with two-colouring (`algorithms/graphs/bipartite.py`)
 - [x] Sparse table for static range min/max/gcd queries (`structures/sparse_table.py`)
-- [ ] Bridges and articulation points (`algorithms/graphs/bridges.py`)
+- [x] Bridges and articulation points (`algorithms/graphs/bridges.py`)
 - [ ] Binary lifting LCA for rooted trees
 
 ## B. Test coverage
