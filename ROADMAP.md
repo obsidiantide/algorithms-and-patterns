@@ -17,7 +17,7 @@ Backlog grouped by domain. Mark items `- [x]` when done.
 - [x] Bipartite check with two-colouring (`algorithms/graphs/bipartite.py`)
 - [x] Sparse table for static range min/max/gcd queries (`structures/sparse_table.py`)
 - [x] Bridges and articulation points (`algorithms/graphs/bridges.py`)
-- [ ] Binary lifting LCA for rooted trees
+- [x] Binary lifting LCA for rooted trees (`structures/binary_lifting_lca.py`)
 
 ## B. Test coverage
 - [x] Property-based comparison tests for sorting against `sorted()`
