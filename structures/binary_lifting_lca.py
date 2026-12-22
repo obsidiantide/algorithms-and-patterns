@@ -1,10 +1,10 @@
 """Lowest common ancestor via binary lifting on a rooted tree."""
-from typing import Dict, Hashable, Iterable, List, Mapping, TypeVar
+from typing import Dict, Generic, Hashable, Iterable, List, Mapping, TypeVar
 
 T = TypeVar("T", bound=Hashable)
 
 
-class BinaryLiftingLCA:
+class BinaryLiftingLCA(Generic[T]):
     """Answer LCA, k-th ancestor and distance queries on a rooted tree.
 
     The tree is given as an undirected adjacency mapping ``{u: neighbours}``
