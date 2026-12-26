@@ -18,6 +18,10 @@ Backlog grouped by domain. Mark items `- [x]` when done.
 - [x] Sparse table for static range min/max/gcd queries (`structures/sparse_table.py`)
 - [x] Bridges and articulation points (`algorithms/graphs/bridges.py`)
 - [x] Binary lifting LCA for rooted trees (`structures/binary_lifting_lca.py`)
+- [x] Edmonds-Karp maximum flow (`algorithms/graphs/max_flow.py`)
+- [x] Hopcroft-Karp bipartite matching (`algorithms/graphs/matching.py`)
+- [ ] Bitmask DP travelling salesman (`algorithms/dynamic/tsp.py`)
+- [ ] Suffix array with LCP (`algorithms/strings/suffix_array.py`)
 
 ## B. Test coverage
 - [x] Property-based comparison tests for sorting against `sorted()`
